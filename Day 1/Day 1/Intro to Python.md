@@ -14,7 +14,9 @@ print(name)  # Prints: maloma
 
 # You can also display by just calling the variable name
 age  # This works in interactive mode
+
 Data Types
+
 Type	Size	Description
 boolean	1 bit	Stores True/False
 byte	1 byte	Stores -128 to 127
@@ -25,7 +27,9 @@ float	4 bytes	Stores decimal numbers
 double	8 bytes	Stores larger decimal numbers
 long	8 bytes	Stores very large whole numbers
 python
+
 # Checking Variable Data Types
+
 type1 = type(name)
 type2 = type(age)
 type3 = type(salary)
@@ -37,6 +41,7 @@ print(type3)  # <class 'float'>
 print(type4)  # <class 'bool'>
 
 # Arithmetic Operations
+
 addition = 5 + 5
 subtraction = 5 - 5
 multiplication = 5 * 5
@@ -50,8 +55,11 @@ print(multiplication)# 25
 print(division)      # 1.0
 print(exponent)      # 3125
 print(parentheses)   # 50
+
 Comparison Operators
+
 Symbol	Description
+
 =	Assignment (stores a value)
 ==	Is equal to?
 !=	Is not equal to?
@@ -63,6 +71,7 @@ and	Both conditions must be true
 or	At least one condition is true
 not	Negates a condition (opposite)
 python
+'
 # Functions - A block of code designed to perform a specific task
 def check_happiness():
     isHappy = False
